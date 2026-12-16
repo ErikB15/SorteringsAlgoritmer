@@ -78,7 +78,7 @@ public class QuickSort implements IntSorter {
      */
     public void quickSort(int[] a, int lo, int hi) {
         if (lo < hi) {
-            int p = partition(a, lo,hi);
+            int p = partition(a, lo, hi);
 
             quickSort(a, lo, p-1);
             quickSort(a, p+1, hi);
