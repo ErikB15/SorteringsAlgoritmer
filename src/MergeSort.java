@@ -23,6 +23,7 @@ public class MergeSort implements IntSorter{
      * Metoder delar upp arrayen. Först kollar vi om det finns 1 element i arrayn,
      * är det det så retunerar vi direkt. Finns då inget att sortera.
      * Vi gör sedan ett rekursivt anrop på dividearray metoden. en för vänstra/lägra halvan och en för högra/högre halva.
+     * Bättre mer detaljerad förklaring finns i mergeSortInsertion klassen om exakt hur merge metoden fungerar. läs den också, orkar inte föra över den hit nu
      *
      * @param arrayToDivide Orginalarrayn som ska sorteras
      * @param tempArray som anänds för att spara värden medan delarna slås ihop
