@@ -35,7 +35,7 @@ public class TestSort {
     }
 
     public static void main(String[] args) {
-        IntSorter sorter = new MergeSortInsertion();
+        IntSorter sorter = new QuickSort();
         
         int firstN = 10000;
 

@@ -5,7 +5,7 @@
 public class QuickSortInsertion implements IntSorter {
     @Override
     public void sort(int[] a) {
-        final int M = 10;
+        final int M = 50;
         int lo = 0;
         int hi = a.length - 1;
 
@@ -46,7 +46,7 @@ public class QuickSortInsertion implements IntSorter {
     }
 
     /**
-     * Utvecklad rekursiv quickSort metod som byter över till Insertion Sort när gränsvärdet lo och hi är mindre än M
+     * Utvecklad quickSort metod som byter över till Insertion Sort när gränsvärdet lo och hi är mindre än M
      * @param a Arrayen som ska sorteras
      * @param lo Startindex för gränsen på delarrayen som ska sorteras
      * @param hi Slutindex för gränsen på delarrayen som ska sorteras
@@ -56,14 +56,20 @@ public class QuickSortInsertion implements IntSorter {
     public void quickSort(int[] a, int lo, int hi, int M) {
         InsertionSorter insSort = new InsertionSorter();
 
-        if (hi - lo + 1 <= M && hi - lo + 1 > 1) {
-            insSort.sort(a, lo, hi);
-        }
-        else if (lo < hi) {
+        while (lo < hi) {
+            if (hi - lo + 1 <= M) {
+                insSort.sort(a, lo, hi);
+                return;
+            }
             int p = partition(a, lo, hi);
 
-            quickSort(a, lo, p-1, M);
-            quickSort(a, p+1, hi, M);
+            if (p - lo < hi - p) {
+                quickSort(a, lo, p - 1, M);
+                lo = p + 1;
+            } else {
+                quickSort(a, p + 1, hi, M);
+                hi = p - 1;
+            }
         }
     }
 }
