@@ -38,7 +38,7 @@ public class QuickSort implements IntSorter {
         while (true) {
             do {
                 i++;
-            } while (i < hi && a[i] < p);
+            } while (i <= hi && a[i] < p);
 
             do {
                 --j;

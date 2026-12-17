@@ -1,3 +1,5 @@
+import java.util.TreeMap;
+
 public class TestSort {
     private static int[] create(int N, boolean ordered) {
         return ordered ?
@@ -35,7 +37,7 @@ public class TestSort {
     }
 
     public static void main(String[] args) {
-        IntSorter sorter = new QuickSort();
+        IntSorter sorter = new MergeSortInsertion();
         
         int firstN = 10000;
 

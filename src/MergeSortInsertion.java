@@ -11,7 +11,7 @@ public class MergeSortInsertion implements IntSorter{
 
     @Override
     public void sort(int[] a) {
-        int M = 10; //värdet ska vi ändra, just ny test
+        int M = 250; //värdet ska vi ändra, just ny test
         int[] tempArray = new int[a.length];
         int lo = 0;
         int hi = a.length - 1;

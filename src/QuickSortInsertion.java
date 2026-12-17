@@ -5,7 +5,7 @@
 public class QuickSortInsertion implements IntSorter {
     @Override
     public void sort(int[] a) {
-        final int M = 50;
+        final int M = 250;
         int lo = 0;
         int hi = a.length - 1;
 
@@ -21,7 +21,7 @@ public class QuickSortInsertion implements IntSorter {
         while (true) {
             do {
                 i++;
-            } while (i < hi && a[i] < p);
+            } while (i <= hi && a[i] < p);
 
             do {
                 --j;
