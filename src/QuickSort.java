@@ -2,7 +2,6 @@
  * @author Mikael
  */
 public class QuickSort implements IntSorter {
-
     /**
      * Detta är metoden som utför själva sorteringen genom att anropa metoden quickSort
      * @param a Arrayen som ska sorteras
@@ -72,8 +71,8 @@ public class QuickSort implements IntSorter {
     /**
      * Vår rekursiva quickSort metod som fortsätter att anropas sålänge startindexet (lo) är mindre än slutindexet (hi)
      * @param a Arrayen som ska sorteras
-     * @param lo Startindex för arrayen som sorteras
-     * @param hi Startindex för arrayen som sorteras
+     * @param lo Startindex för gränsen på delarrayen som ska sorteras
+     * @param hi Slutindex för gränsen på delarrayen som ska sorteras
      * @author Mikael
      */
     public void quickSort(int[] a, int lo, int hi) {
